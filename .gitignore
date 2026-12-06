@@ -1,0 +1,21 @@
+@"
+# Archivos compilados de Java
+*.class
+
+# Temporales y registros
+*.tmp
+*.log
+
+# Salidas de build tools (por si acaso)
+target/
+build/
+out/
+
+# Archivos de entorno y del sistema
+.env
+.DS_Store
+Thumbs.db
+
+# Configuracion personal de VS Code (opcional)
+.vscode/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
