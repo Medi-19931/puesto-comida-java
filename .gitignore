@@ -1,4 +1,3 @@
-@"
 # Archivos compilados de Java
 *.class
 
@@ -18,4 +17,3 @@ Thumbs.db
 
 # Configuracion personal de VS Code (opcional)
 .vscode/
-"@ | Out-File -FilePath .gitignore -Encoding utf8
