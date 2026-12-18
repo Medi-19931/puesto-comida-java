@@ -167,7 +167,7 @@ public class BocadoExpress {
         System.out.println("||  HOTDOG                 1.50€  |  |     |                                     |_|_|_|_|_|_|_|_|  |                                              |        |");
         System.out.println("||  SODA                     50€  |  |     |                                     |_____________|_|  |                                              |        |");
         System.out.println("||                                |  |     |                                     |    >   <    | | <|                                              |        |");
-        System.out.println("||                                |  |     |                                     |   ˶  ᵕ ˶    | |  |                                              |        |");
+        System.out.println("||                                |  |     |                                     |   0  _ 0    | |  |                                              |        |");
         System.out.println("||                                |  |     |                                     |_____________|/   +----------------------------------------------+        |");
         System.out.println("||                                |  |     |  /^   /^                          ________|__|_________                                                        |");
         System.out.println("||                                |  |     | |  | |  |                         |___|         |___|_|                                                        |");
